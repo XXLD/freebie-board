@@ -1,5 +1,15 @@
 [
  {
+  "title": "Borderlands 4: holiday SHiFT codes (5 skins)",
+  "store": "2K",
+  "kind": "loot",
+  "url": "https://2k.com/games/borderlands/borderlands-4/news/12-days-of-mercenary-day",
+  "endsAt": "2030-12-31T23:59:00Z",
+  "endsApprox": true,
+  "requires": "Borderlands 4 and a SHiFT account",
+  "note": "Needs base game Borderlands 4. Five cosmetic codes listed on the official page."
+ },
+ {
   "title": "Aimlabs 30 Day Trial key",
   "store": "Alienware Arena",
   "kind": "loot",
@@ -213,6 +223,13 @@
   "note": "Needs base game 3on3 FreeStyle. Steam key; link is a GamerPower redirect (no direct claim page verified)."
  },
  {
+  "title": "99 NIGHTS IN THE APOCALYPSE Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4362490",
+  "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
+ },
+ {
   "title": "AIDA Space Program Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -317,6 +334,13 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "Can We Cook? Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5586390",
+  "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
+ },
+ {
   "title": "Cao Cao the Legend Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -361,6 +385,15 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "Dataclysm Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3303720",
+  "endsAt": "2027-01-07T23:59:00Z",
+  "endsApprox": true,
+  "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
+ },
+ {
   "title": "Daughter of Voodoo Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -373,6 +406,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/5225280",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "Delivery Survivors Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4033640",
+  "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
  },
  {
   "title": "Diesel Knights Playtest",
@@ -438,6 +478,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/1797450",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "Fairyland Online (Beta)",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4766400",
+  "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
  },
  {
   "title": "Final Flock Playtest",
@@ -540,13 +587,6 @@
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
  },
  {
-  "title": "Koshmar: The Last Reverie Playtest",
-  "store": "Steam",
-  "kind": "playtest",
-  "url": "https://store.steampowered.com/app/2882720",
-  "note": "Request Access on the Steam page (verified); access not guaranteed."
- },
- {
   "title": "Kronon Era Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -636,6 +676,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/2896010",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "Planet Eater Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5641230",
+  "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
  },
  {
   "title": "Primordial Empire Playtest",
@@ -789,15 +836,6 @@
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
  },
  {
-  "title": "Thveit Playtest",
-  "store": "Steam",
-  "kind": "playtest",
-  "url": "https://store.steampowered.com/app/3924780",
-  "endsAt": "2026-12-26T23:59:00Z",
-  "endsApprox": true,
-  "note": "Request Access on the Steam page; access not guaranteed."
- },
- {
   "title": "Tiny Cauldron Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -918,6 +956,8 @@
   "store": "Stove",
   "kind": "game",
   "url": "https://www.gamerpower.com/open/gigabash-pc-giveaway",
+  "endsAt": "2026-12-31T23:59:00Z",
+  "endsApprox": true,
   "note": "Stove giveaway via GamerPower, $24.99 value. End date unknown."
  },
  {
@@ -961,7 +1001,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/albion-online",
-  "endsAt": "2026-12-28T09:29:59Z",
+  "endsAt": "2026-12-29T09:29:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1029,15 +1069,6 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Captain's Call Twitch drops (3 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/captains-call",
-  "endsAt": "2026-12-27T03:23:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
   "title": "Chaos Zero Nightmare Twitch drops (1 drops)",
   "store": "Twitch",
   "kind": "drop",
@@ -1079,7 +1110,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/coryphaeus-championships",
-  "endsAt": "2026-12-26T12:29:59Z",
+  "endsAt": "2026-12-28T00:29:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1225,7 +1256,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/eternal-return",
-  "endsAt": "2026-12-27T19:59:59Z",
+  "endsAt": "2026-12-28T19:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1271,15 +1302,6 @@
   "kind": "drop",
   "url": "https://twitchdrops.app/game/freestyle-football-2",
   "endsAt": "2026-12-31T09:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
-  "title": "GRAIN ROT Twitch drops (2 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/grain-rot",
-  "endsAt": "2026-12-26T17:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1442,7 +1464,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/madden-nfl-27",
-  "endsAt": "2026-12-28T04:59:59Z",
+  "endsAt": "2026-12-29T04:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1465,7 +1487,7 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Marvel Rivals Twitch drops (16 drops)",
+  "title": "Marvel Rivals Twitch drops (10 drops)",
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/marvel-rivals",
@@ -1501,11 +1523,11 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Mobile Dungeon Twitch drops (4 drops)",
+  "title": "Mobile Dungeon Twitch drops (8 drops)",
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/mobile-dungeon",
-  "endsAt": "2026-12-27T21:59:59Z",
+  "endsAt": "2027-01-03T21:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1532,7 +1554,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/naraka-bladepoint",
-  "endsAt": "2026-12-28T03:59:59Z",
+  "endsAt": "2026-12-30T03:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1604,7 +1626,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/out-of-the-park-baseball-27",
-  "endsAt": "2026-12-28T13:59:59Z",
+  "endsAt": "2026-12-31T13:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1636,11 +1658,11 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Poco Loco Twitch drops (4 drops)",
+  "title": "Poco Loco Twitch drops (8 drops)",
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/poco-loco",
-  "endsAt": "2026-12-27T22:59:59Z",
+  "endsAt": "2027-01-03T22:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1676,7 +1698,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/ravenquest",
-  "endsAt": "2026-12-26T16:59:59Z",
+  "endsAt": "2026-12-27T16:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1694,7 +1716,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/rise-online",
-  "endsAt": "2026-12-26T17:56:59Z",
+  "endsAt": "2026-12-28T17:56:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1901,7 +1923,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/the-quinfall",
-  "endsAt": "2026-12-26T23:59:59Z",
+  "endsAt": "2026-12-28T23:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2213,6 +2235,15 @@
   "url": "https://zenixra.itch.io/99f",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.99 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "<synth:bonfire>",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://closuu.itch.io/synth-bonfire",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($2.00 normally), verified $0 on 2026-12-27; claim to keep."
  },
  {
   "title": "A Game About Breaking Walls [PROTOTYPE]",
@@ -2642,6 +2673,15 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
  },
  {
+  "title": "Bastion Charnier",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://crusfire.itch.io/bastion-charnier",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($3.99 normally), verified $0 on 2026-12-27; claim to keep."
+ },
+ {
   "title": "Beanman",
   "store": "itch.io",
   "kind": "game",
@@ -2841,15 +2881,6 @@
   "url": "https://whatnotstudios.itch.io/bones-in-the-boneyard",
   "endsAt": "2027-01-15T07:00:00Z",
   "note": "100% off ($1.99 normally), verified $0 on 2026-12-17; claim to keep."
- },
- {
-  "title": "Boom and Block",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://archer-87.itch.io/boom-and-block",
-  "endsAt": "2026-12-26T18:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-25; claim to keep."
  },
  {
   "title": "Booth Butcher DEMO",
@@ -3052,14 +3083,6 @@
   "note": "100% off on itch.io (sale), claim to keep"
  },
  {
-  "title": "CONPLAN Z",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://maxmakes.itch.io/conplan-z",
-  "endsAt": "2027-01-05T18:00:00Z",
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
   "title": "CRIMSON VIVISECTION  FILE 09 THE BODY WITHOUT EXIT",
   "store": "itch.io",
   "kind": "game",
@@ -3201,15 +3224,6 @@
   "endsAt": "2026-12-30T17:50:00Z",
   "endsApprox": false,
   "note": "100% off ($2.00 normally), verified $0 on 2026-12-07; claim to keep. End time not shown."
- },
- {
-  "title": "Christmas '04",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://cold-borscht-studios.itch.io/christmas-04",
-  "endsAt": "2027-01-05T18:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-26; claim to keep."
  },
  {
   "title": "Christmas Miracle",
@@ -3476,15 +3490,6 @@
   "note": "100% off ($7.00 normally), verified $0 on 2026-12-07; claim to keep."
  },
  {
-  "title": "DEADZONE",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://noobix-games.itch.io/deadzone",
-  "endsAt": "2026-12-27T03:45:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
- },
- {
   "title": "DIRE ECHO",
   "store": "itch.io",
   "kind": "game",
@@ -3492,15 +3497,6 @@
   "endsAt": "2026-12-31T14:57:00Z",
   "endsApprox": false,
   "note": "100% off ($4.99 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
-  "title": "DON'T LET HIM POOP",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://forsakenmike.itch.io/dont-let-him-poop",
-  "endsAt": "2026-12-27T00:41:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.99 normally), verified $0 on 2026-12-26; claim to keep."
  },
  {
   "title": "DONT LEAVE — CHAPTER 1 THE SEVEN BEARS",
@@ -3588,14 +3584,6 @@
   "note": "100% off on itch.io (sale), claim to keep"
  },
  {
-  "title": "DelveWright",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://selodev.itch.io/delvewright",
-  "endsAt": "2026-12-27T00:15:00Z",
-  "note": "100% off ($7.99 normally), page shows 100% sale on 2026-12-13; claim to keep."
- },
- {
   "title": "Desanctify",
   "store": "itch.io",
   "kind": "game",
@@ -3679,14 +3667,6 @@
   "url": "https://comix-studios.itch.io/dont-look-back",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($4.50 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
-  "title": "Don't Open the Door - Home Alone Horror Game",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://nightmoon-studio.itch.io/dont-open-the-door",
-  "endsAt": "2027-01-05T18:00:00Z",
-  "note": "100% off ($3.00 normally), verified $0 on 2026-12-22; claim to keep."
  },
  {
   "title": "Don't answer",
@@ -3908,15 +3888,6 @@
   "note": "100% off on itch.io (sale), claim to keep"
  },
  {
-  "title": "Emberjade",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://theconqueror001.itch.io/emberjade",
-  "endsAt": "2026-12-26T14:35:00Z",
-  "endsApprox": false,
-  "note": "100% off ($8.00 normally), verified $0 on 2026-12-26; claim to keep."
- },
- {
   "title": "End Of Democracy",
   "store": "itch.io",
   "kind": "game",
@@ -4025,15 +3996,6 @@
   "kind": "game",
   "url": "https://whatnotstudios.itch.io/expandoscape",
   "endsAt": "2027-01-15T07:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
- },
- {
-  "title": "FAT BOY RUSH",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://noobix-games.itch.io/fat-boy-rush",
-  "endsAt": "2026-12-27T06:55:00Z",
   "endsApprox": false,
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
  },
@@ -4150,23 +4112,6 @@
   "note": "100% off ($5.00 normally), verified $0 on 2026-12-22; claim to keep."
  },
  {
-  "title": "Flawdread 98",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://kuraishimi.itch.io/flawdread-98",
-  "endsAt": "2027-01-05T18:00:00Z",
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
-  "title": "Fliegeralarm AGA",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://fliegeralarm-games.itch.io/fliegeralarm-aga",
-  "endsAt": "2026-12-27T10:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($2.00 normally), verified $0 on 2026-12-24; claim to keep."
- },
- {
   "title": "Flight 1",
   "store": "itch.io",
   "kind": "game",
@@ -4191,6 +4136,15 @@
   "endsAt": "2026-12-30T23:00:00Z",
   "endsApprox": false,
   "note": "100% off ($6.66 normally), verified; sale ends 2026-10-31."
+ },
+ {
+  "title": "Flufftopia",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://smokesomefrogs.itch.io/flufftopia",
+  "endsAt": "2026-12-31T09:16:00Z",
+  "endsApprox": false,
+  "note": "100% off ($2.50 normally), verified $0 on 2026-12-27; claim to keep."
  },
  {
   "title": "Forget-me-not",
@@ -4735,9 +4689,9 @@
   "store": "itch.io",
   "kind": "game",
   "url": "https://huenx.itch.io/kaizokuonline",
-  "endsAt": "2026-12-26T22:00:00Z",
+  "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
-  "note": "100% off on itch.io, verified $0 on 2026-12-07; claim to keep. End time not shown."
+  "note": "100% off (1.00€ normally), verified 0.00€ on 2026-12-27; sale extended; claim to keep."
  },
  {
   "title": "Kapi Online",
@@ -4746,14 +4700,6 @@
   "url": "https://otaviokmkm.itch.io/kapi-online",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-17; claim to keep."
- },
- {
-  "title": "Kasumi: Duel Among the Spider Lilies",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://adamnn.itch.io/kasumi",
-  "endsAt": "2026-12-26T16:01:00Z",
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
  },
  {
   "title": "Kezvoryn",
@@ -4935,6 +4881,15 @@
   "endsAt": "2026-12-31T04:00:00Z",
   "endsApprox": false,
   "note": "100% off ($2.00 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Legend of Kiara Dragon revival",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://liyn-lyran.itch.io/legend-of-kiara-dragon-revival",
+  "endsAt": "2026-12-31T05:12:00Z",
+  "endsApprox": false,
+  "note": "100% off ($5.00 normally), verified $0 on 2026-12-27; claim to keep."
  },
  {
   "title": "Legend of the Cave",
@@ -5143,15 +5098,6 @@
   "note": "100% off ($6.99 normally), verified $0 on 2026-12-23; claim to keep."
  },
  {
-  "title": "MEstri",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://mestrigames.itch.io/mestri",
-  "endsAt": "2026-12-26T18:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($20.00 normally), page shows 100% sale on 2026-12-11; claim to keep. End time not shown."
- },
- {
   "title": "Machine's Prayer",
   "store": "itch.io",
   "kind": "game",
@@ -5191,6 +5137,15 @@
   "url": "https://bigvacuole.itch.io/mangyoku-fever",
   "endsAt": "2027-01-01T15:59:00Z",
   "note": "100% off ($4.99 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Maqlob",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://takya.itch.io/maqlob",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($3.00 normally), verified $0 on 2026-12-27; claim to keep."
  },
  {
   "title": "Marine ShootOut",
@@ -5296,6 +5251,15 @@
   "note": "100% off ($1.50 normally), verified $0 on 2026-12-07; claim to keep. End time not shown."
  },
  {
+  "title": "Missing Direction",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rantdomly.itch.io/missing-direction",
+  "endsAt": "2026-12-31T12:27:00Z",
+  "endsApprox": false,
+  "note": "100% off ($3.99 normally), verified $0 on 2026-12-27; claim to keep."
+ },
+ {
   "title": "Modern Living Simulator",
   "store": "itch.io",
   "kind": "game",
@@ -5346,15 +5310,6 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-07; claim to keep. End time not shown."
  },
  {
-  "title": "Mosslight Hollow",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://epicurusgames.itch.io/mosslight-hollow",
-  "endsAt": "2026-12-27T07:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($10.00 normally), verified $0 on 2026-12-24; claim to keep."
- },
- {
   "title": "Mud Slinger",
   "store": "itch.io",
   "kind": "game",
@@ -5370,15 +5325,6 @@
   "url": "https://jeyers-development.itch.io/mbp",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($2.99 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
-  "title": "My Christmas",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://lisinszkylaci.itch.io/my-christmas",
-  "endsAt": "2026-12-26T22:59:00Z",
-  "endsApprox": false,
-  "note": "100% off ($5.00 normally), verified $0 on 2026-12-25; claim to keep."
  },
  {
   "title": "My Cute Beings",
@@ -5606,14 +5552,6 @@
   "note": "100% off ($1.99 normally), verified $0 on 2026-12-25; claim to keep. Soundtrack add-on."
  },
  {
-  "title": "One Bad Hot Dog",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://figerox.itch.io/one-bad-hot-dog",
-  "endsAt": "2026-12-26T13:35:00Z",
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
   "title": "One More Dash",
   "store": "itch.io",
   "kind": "game",
@@ -5653,15 +5591,6 @@
   "url": "https://khaled-khader.itch.io/only-one-move",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
-  "title": "Operation Overkill: Grenades of Liberty",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://mikeyoflegend.itch.io/operation-overkill-grenades-of-liberty",
-  "endsAt": "2027-12-24T23:00:00Z",
-  "endsApprox": false,
-  "note": "100% off, sale end re-checked 2026-12-26; claim to keep."
  },
  {
   "title": "Orbital Paladin Melchior Y",
@@ -5800,15 +5729,6 @@
   "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
- },
- {
-  "title": "PlanomallyA7",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://davdion.itch.io/planomallya7",
-  "endsAt": "2026-12-26T18:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-26; claim to keep."
  },
  {
   "title": "Pocket Words",
@@ -6065,6 +5985,15 @@
   "note": "100% off ($1.99 normally), verified $0 on 2026-12-23; claim to keep."
  },
  {
+  "title": "Relaxing Snow Cleaning",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://halfcab.itch.io/relaxing-snow-cleaning",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-27; claim to keep."
+ },
+ {
   "title": "Return to the Backrooms",
   "store": "itch.io",
   "kind": "game",
@@ -6233,13 +6162,13 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-24; claim to keep. Browser game."
  },
  {
-  "title": "SERPENT_OVERDRIVE.EXE",
+  "title": "SEVEN WAVES / SETE ONDAS",
   "store": "itch.io",
   "kind": "game",
-  "url": "https://mild-samuels.itch.io/serpent-overdrive",
-  "endsAt": "2026-12-26T15:59:00Z",
+  "url": "https://maringruta.itch.io/sete-ondas",
+  "endsAt": "2027-01-10T02:59:00Z",
   "endsApprox": false,
-  "note": "100% off ($4.99 normally), verified $0 on 2026-12-24; claim to keep."
+  "note": "100% off ($2.99 normally), verified $0 on 2026-12-27; claim to keep."
  },
  {
   "title": "SKRRRT",
@@ -6439,15 +6368,6 @@
   "endsAt": "2027-01-04T21:44:00Z",
   "endsApprox": false,
   "note": "100% off ($1.00 normally), page shows 100% sale on 2026-12-11; claim to keep. End time not shown."
- },
- {
-  "title": "Shoot Gam X",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://kevthedinosaurman.itch.io/shoot-gam-x",
-  "endsAt": "2026-12-26T18:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-26; claim to keep."
  },
  {
   "title": "Siegefolk",
@@ -6801,14 +6721,6 @@
   "note": "100% off ($2.00 normally), verified $0 on 2026-12-22; claim to keep."
  },
  {
-  "title": "Suck the Cream",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://rexvaga.itch.io/suck-the-cream",
-  "endsAt": "2026-12-26T20:37:00Z",
-  "note": "100% off ($2.99 normally), verified $0 on 2026-12-22; claim to keep."
- },
- {
   "title": "Sudoku",
   "store": "itch.io",
   "kind": "game",
@@ -6831,23 +6743,6 @@
   "url": "https://soowekgames.itch.io/survivor",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-17; claim to keep."
- },
- {
-  "title": "Syntra",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://syntra.itch.io/syntra",
-  "endsAt": "2026-12-26T23:59:00Z",
-  "note": "100% off, verified $0 on 2026-11-10; claim to keep."
- },
- {
-  "title": "Syntra",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://2druin.itch.io/syntra",
-  "endsAt": "2026-12-26T23:59:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.99 normally), verified $0 on 2026-12-07; claim to keep. End time not shown."
  },
  {
   "title": "TANK",
@@ -7119,15 +7014,6 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
  },
  {
-  "title": "The Father's Story",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://brokenhammergames.itch.io/the-fathers-story",
-  "endsAt": "2026-12-26T18:00:00Z",
-  "endsApprox": false,
-  "note": "100% off ($3.37 normally), verified $0 on 2026-12-26; claim to keep."
- },
- {
   "title": "The Final Death",
   "store": "itch.io",
   "kind": "game",
@@ -7288,15 +7174,6 @@
   "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
   "note": "100% off ($6.00 normally), verified $0 on 2026-12-23; claim to keep."
- },
- {
-  "title": "The Secrets of The Forbidden Chamber: Ultimate edition",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://random-game-studios.itch.io/the-secrets-of-the-forbidden-chamber-ultimate-edition",
-  "endsAt": "2026-12-26T18:15:00Z",
-  "endsApprox": false,
-  "note": "100% off ($1.99 normally), verified $0 on 2026-12-26; claim to keep."
  },
  {
   "title": "The Silent Stalker (The Deep Elements) Episode 1",
@@ -7538,14 +7415,6 @@
   "note": "100% off ($1.00 normally), page shows 100% sale on 2026-12-11; claim to keep. End time not shown."
  },
  {
-  "title": "Tunnel Rat",
-  "store": "itch.io",
-  "kind": "game",
-  "url": "https://slaughtergamesstudio.itch.io/tunnel-rat",
-  "endsAt": "2026-12-26T23:53:00Z",
-  "note": "100% off on itch.io, verified $0 on 2026-12-03; claim to keep."
- },
- {
   "title": "Tux Kart 3d",
   "store": "itch.io",
   "kind": "game",
@@ -7746,6 +7615,15 @@
   "url": "https://mashiloo.itch.io/vigilia",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Vigília",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://znego.itch.io/vigilia",
+  "endsAt": "2027-01-24T12:25:00Z",
+  "endsApprox": false,
+  "note": "100% off ($5.00 normally), verified $0 on 2026-12-27; claim to keep."
  },
  {
   "title": "Villa Bigote",
