@@ -170,16 +170,6 @@
   "note": "Needs base game Path of Exile 2. Claim in the in-game shop (not the website). GamerPower redirect."
  },
  {
-  "title": "Arcadia Fallen",
-  "store": "Prime Gaming",
-  "kind": "game",
-  "url": "https://luna.amazon.de/claims/arcadia-fallen-aga/dp/amzn1.pg.item.5e2bfe23-c415-4cce-8634-ab6aa1ed76ae",
-  "endsAt": "2026-12-28T23:59:00Z",
-  "endsApprox": true,
-  "requires": "Prime",
-  "note": "Amazon Games App code (Luna). USK 12."
- },
- {
   "title": "Bloodshed",
   "store": "Prime Gaming",
   "kind": "game",
@@ -287,6 +277,13 @@
   "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
  },
  {
+  "title": "AI Farm Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4635750",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "AIDA Space Program Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -315,6 +312,13 @@
   "note": "Join the Playtest button on the Steam page (verified)."
  },
  {
+  "title": "All In: Reckoning Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5410190",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "AlpineFall Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -336,6 +340,13 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Apocalyptica Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3036840",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Ashfall Command Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -355,6 +366,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3290310",
   "note": "Playtest button on the Steam page (verified 2026-12-28); access not guaranteed."
+ },
+ {
+  "title": "BATTLE SHRIMP Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5212790",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "BERG Playtest",
@@ -406,6 +424,20 @@
   "note": "Request Access on the Steam page (verified); access not guaranteed. Next test announced for 26-28 Dec."
  },
  {
+  "title": "BetDog Cards Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4898130",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Bird Game 3 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2650150",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Black Bristol Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -441,6 +473,20 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Botlings Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4139440",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "BroCode Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4554700",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Bubble Boom 2000 Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -453,6 +499,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3160920",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "Business Simulator Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3098060",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "CHAINSPIRE Playtest",
@@ -478,6 +531,20 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "CRIMPO QUEST Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4192470",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Camping Tycoon Simulator Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5139320",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Can We Cook? Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -492,11 +559,25 @@
   "note": "Request Access on the Steam page; developer grants access in waves."
  },
  {
+  "title": "Card Train Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5515020",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Cart Legends Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/2452640",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "CastCorner Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5564900",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Cat Fight Playtest",
@@ -506,6 +587,20 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "Categories Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4365640",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Catollector Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4469040",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Cave of Treats",
   "store": "Steam",
   "kind": "game",
@@ -513,6 +608,13 @@
   "endsAt": "2027-02-15T23:59:00Z",
   "endsApprox": true,
   "note": "Free on Steam; reported to be delisted on 15 Feb 2027 (LevelUp, GameRant): add to library before then."
+ },
+ {
+  "title": "Cells of Division Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3879680",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Chain Corp Playtest",
@@ -529,6 +631,20 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Chaos of Three Kingdoms Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3408370",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Chess Army Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4971900",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Chop Shop playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -541,6 +657,20 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3973810",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Cinderwake Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5404010",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Cinema Simulator 2027 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3098070",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Clash of Adventurers Playtest",
@@ -564,11 +694,39 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Count Your Sins Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5046830",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Coy's Escape Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5378740",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "CrackSword Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4185230",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Cricket Manager Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4925810",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Crossroads: Forgotten Paths Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5418550",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Cute Away: Paws Caretaker Simulator Playtest",
@@ -601,6 +759,13 @@
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
  },
  {
+  "title": "Dead Hand Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4631120",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "DeadDrop Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -629,6 +794,13 @@
   "note": "Playtest button on the Steam page (verified 2026-12-27); access not guaranteed."
  },
  {
+  "title": "DeskTrack Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2673600",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Diesel Knights Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -636,11 +808,32 @@
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
  },
  {
+  "title": "Dimension Defenders Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4707460",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Dimensional Craft Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4247000",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Dino Domino Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3921050",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "Dirt Fishing: Metal Detecting Simulator Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5039190",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Disaster Drive Playtest",
@@ -655,6 +848,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/5145960",
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Don't Get Caught by the Teacher! Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5359450",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Donuts in Space Playtest",
@@ -736,6 +936,13 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "EndlessHorde Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4986540",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Evergrind Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -779,6 +986,13 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "FateTrigger Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5657800",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Feodika Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -800,6 +1014,13 @@
   "note": "Request Access on the Steam page; developer grants access in waves."
  },
  {
+  "title": "Final Kastle Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5591660",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Firmamentum Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -819,6 +1040,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/5542180",
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Flempire Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2176920",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Flowbound Playtest",
@@ -849,6 +1077,13 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "GODSPEED Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5119800",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Galactic Wargames Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -870,11 +1105,25 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Give Us Back Gravity Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5358580",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Glory To The Heroes Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/2239670",
   "note": "Playtest button on the Steam page (verified 2026-12-28); access not guaranteed."
+ },
+ {
+  "title": "Gnomes Vs Knights Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4999000",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Gobs of Glory Playtest",
@@ -905,11 +1154,39 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Guess What's Behind! Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5199400",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Gun Gone Wrong Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3502460",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "HYPNOSYNC Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2986590",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Halo Wars Community Mod Tools Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4989400",
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Heavens Gate Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4871990",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Hermertia Wars Playtest",
@@ -940,11 +1217,25 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Hume Index Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2563090",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Hushwick Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/5630960",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "Hypernova Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4388710",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "I Missed the Apocalypse",
@@ -954,6 +1245,13 @@
   "endsAt": "2027-01-12T00:00:00Z",
   "endsApprox": true,
   "note": "Becomes paid (4.99 EUR) on 12 Jan 2027: add to library before then to keep it (developer announcement on Steam)."
+ },
+ {
+  "title": "Infinite Fantasy Battlefront Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3953490",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Infinite Soul Playtest",
@@ -975,6 +1273,27 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4768190",
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Jetski TD Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5470890",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Judgment Day: Pacific Assault Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3009980",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "KEYCERTO Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5469410",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Karmic Playtest",
@@ -1026,6 +1345,13 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Legends of the Pitch Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5294190",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Let My Family In Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1033,11 +1359,25 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "Lia’s Rolling Club Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5475450",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Lifeless Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4948900",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Lucky Sip Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4382360",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Lunar Soil Playtest",
@@ -1054,11 +1394,32 @@
   "note": "Request Access on the Steam page; developer grants access in waves."
  },
  {
+  "title": "Magic Kingdom Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3700120",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Magical Ascent Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4693590",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Manikineko Online Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/1456420",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Mega Beast! Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4183850",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Midnight Pet Clinic Playtest",
@@ -1110,11 +1471,46 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "Motor Havoc Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4935150",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "MusiCo:3 | Code for Music Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5067350",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "N.E.O.N. HORIZON Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4955250",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "NadeX - FPS Shooting Game Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2997020",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "NanoPets Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/5096360",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Network Engineer Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4753950",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "New America Playtest",
@@ -1145,6 +1541,13 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Not My Child Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4157670",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "OVR Space Dragger Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1159,11 +1562,32 @@
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
  },
  {
+  "title": "One Man's Trash: Pawn Shop After Dark Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4489570",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Onimusha: Way of the Sword Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/2638890",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Otherworld Shards Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4821570",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Outbreak Checkpoint Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5402450",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Overlay Playtest",
@@ -1180,6 +1604,20 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Paranormal Events Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2763970",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Pawcraft: Adventure Workshop Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4864070",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Phantom Protocol Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1194,6 +1632,13 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Pixel Chroma Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5023800",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Planet Eater Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1206,6 +1651,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3761960",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "PotionPanic Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4533650",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Primordial Empire Playtest",
@@ -1245,6 +1697,41 @@
   "note": "Free alpha playtest build of Prototech, released 8 Oct; no end date shown."
  },
  {
+  "title": "Public Backrooms Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4885090",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "REMM: Space Adjutant Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4075190",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Raid Lead - Echoes of Gaia Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5010000",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Rally Panic with the BRO! Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5111930",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Rally Point: 3030 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5046790",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Rebel Core: Awakens Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1257,6 +1744,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4056120",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Restart Zero Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/1585310",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Rift Ascendants Playtest",
@@ -1294,11 +1788,32 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "RuinBlade Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4834110",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "S.M.A.C.K. Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/2118060",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "SCRAP RECLAIM スクラップ・リクレイム Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5507780",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "SKYGUARD: Last Light Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5427620",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "SLOPArena Playtest",
@@ -1362,6 +1877,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3540820",
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
+ },
+ {
+  "title": "Shelf-Employed Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5038020",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Shining: Block 21 Playtest",
@@ -1469,6 +1991,13 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Starfall Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5015410",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Starlight Blade Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1502,6 +2031,20 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3242010",
   "note": "Playtest button on the Steam page (verified 2026-12-28); access not guaranteed."
+ },
+ {
+  "title": "THE DESCENT PROTOCOL. Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/1874860",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "THE IMPOSTOR Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3753550",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "THE MOST GIGACHAD SURVIVORS Playtest",
@@ -1548,6 +2091,27 @@
   "note": "Request Access on the Steam page; access not guaranteed."
  },
  {
+  "title": "The Chairman Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4468880",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "The Crust Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/1465470",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "The Drawn Hour Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4896520",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "The Gloaming Hand - First Light Pack",
   "store": "Steam",
   "kind": "dlc",
@@ -1555,11 +2119,25 @@
   "note": "Needs base game The Gloaming Hand (free-to-play); get the game now to keep the pack. End date not announced."
  },
  {
+  "title": "The Gods' Tower Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5623990",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "The Joust Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4744160",
   "note": "Request Access on the Steam page; developer grants access in waves."
+ },
+ {
+  "title": "The Last of RAM Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4577980",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "The Perilous North Playtest",
@@ -1590,6 +2168,13 @@
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Trailquest MTB Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3895440",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Train Sim World 7: Metrolink Holiday Train Pack",
   "store": "Steam",
   "kind": "dlc",
@@ -1606,6 +2191,13 @@
   "endsAt": "2027-01-04T18:00:00Z",
   "endsApprox": false,
   "note": "DLC for Train Simulator Classic (GamerPower says base game not required). 100% off verified on Steam (DE price Free); end date from GamerPower."
+ },
+ {
+  "title": "Treaty Ground: Corridor 2032 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5230120",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "TriLeague UFO Wars Playtest",
@@ -1636,6 +2228,20 @@
   "note": "Playtest button on the Steam page (verified 2026-12-28); access not guaranteed."
  },
  {
+  "title": "UNLISTED Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5057630",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Ultra Kingdoms Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/2691250",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Undying Echoes Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1650,11 +2256,32 @@
   "note": "Request Access on the Steam page (button verified 2026-12-26); access not guaranteed."
  },
  {
+  "title": "Uppercute Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/3151660",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "Urban Struggle Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4357060",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "V.O.L.T. Survivors Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4934810",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "VITA: Observa.Memento.Adservo. Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4059090",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Verse Project Playtest",
@@ -1678,11 +2305,25 @@
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
  },
  {
+  "title": "Virtual Pager by K3N Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4950520",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Void Raid Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3961850",
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "Voltswarm Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4979220",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "Vorynth : Ashfall Playtest",
@@ -1741,6 +2382,13 @@
   "note": "Join the Playtest button on the Steam page (verified)."
  },
  {
+  "title": "Wish In One Hand Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5168500",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "Wonder Glider Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1769,6 +2417,13 @@
   "note": "Open playtest: Request Access on the Steam page; access granted in waves."
  },
  {
+  "title": "mechakucha pakurion Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5029710",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "不知道取什么名字 Playtest",
   "store": "Steam",
   "kind": "playtest",
@@ -1776,11 +2431,39 @@
   "note": "Request Access on the Steam page; developer grants access in waves."
  },
  {
+  "title": "声韵之恋 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4375880",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "寒伶：北齐流民录 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/5414310",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
   "title": "微光 - Glimmer Playtest",
   "store": "Steam",
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/4908650",
   "note": "Request Access button; access not guaranteed on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "我的钓鱼世界2 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4938070",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
+ },
+ {
+  "title": "时光餐厅 Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4399360",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "精神寄生 Playtest",
@@ -1795,6 +2478,13 @@
   "kind": "playtest",
   "url": "https://store.steampowered.com/app/3097860",
   "note": "Join the Playtest button on the Steam page (verified 2026-12-28)."
+ },
+ {
+  "title": "迷家 mygohome Playtest",
+  "store": "Steam",
+  "kind": "playtest",
+  "url": "https://store.steampowered.com/app/4809140",
+  "note": "Playtest button on the Steam page (verified 2026-12-29); access not guaranteed."
  },
  {
   "title": "GigaBash",
@@ -1913,38 +2603,11 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Coin Pusher World Twitch drops (6 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/coin-pusher-world",
-  "endsAt": "2026-12-28T23:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
-  "title": "Conqueror's Blade Twitch drops (3 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/conquerors-blade",
-  "endsAt": "2026-12-28T22:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
   "title": "Coryphaeus Championships Twitch drops (1 drops)",
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/coryphaeus-championships",
-  "endsAt": "2026-12-28T19:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
-  "title": "Crossout Remastered Twitch drops (1 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/crossout",
-  "endsAt": "2026-12-28T20:29:59Z",
+  "endsAt": "2026-12-29T11:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -1962,7 +2625,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/dk-online",
-  "endsAt": "2026-12-29T07:59:59Z",
+  "endsAt": "2027-01-05T07:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2003,29 +2666,11 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Doomsday: Last Survivors Twitch drops (1 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/doomsday-last-survivors",
-  "endsAt": "2026-12-29T08:14:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
   "title": "Dungeons & Dragons Twitch drops (2 drops)",
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/dungeons-and-dragons",
   "endsAt": "2026-12-31T07:58:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
-  "title": "EA Sports College Football 27 Twitch drops (2 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/ea-sports-college-football-27",
-  "endsAt": "2026-12-29T04:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2079,7 +2724,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/eternal-return",
-  "endsAt": "2026-12-29T19:59:59Z",
+  "endsAt": "2026-12-30T19:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2156,15 +2801,6 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Hold Your Horses Twitch drops (1 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/hold-your-horses",
-  "endsAt": "2026-12-28T23:58:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
   "title": "Honkai Impact 3rd Twitch drops (4 drops)",
   "store": "Twitch",
   "kind": "drop",
@@ -2210,15 +2846,6 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "League of Legends Twitch drops (1 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/league-of-legends",
-  "endsAt": "2026-12-28T17:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
   "title": "Legend of YMIR Twitch drops (14 drops)",
   "store": "Twitch",
   "kind": "drop",
@@ -2233,15 +2860,6 @@
   "kind": "drop",
   "url": "https://twitchdrops.app/game/loftia",
   "endsAt": "2027-01-03T16:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
-  "title": "Lords Mobile Twitch drops (2 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/lords-mobile",
-  "endsAt": "2026-12-29T08:21:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2268,17 +2886,25 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/madden-nfl-27",
-  "endsAt": "2026-12-30T04:59:59Z",
+  "endsAt": "2026-12-31T04:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "Marathon Twitch drops (4 drops)",
+  "title": "Marathon Twitch drops (10 drops)",
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/marathon",
-  "endsAt": "2026-12-29T16:59:59Z",
+  "endsAt": "2027-01-05T16:59:59Z",
   "requires": "Twitch account linked to the game",
+  "note": "Watch eligible streams with your Twitch account linked to the game"
+ },
+ {
+  "title": "Marbles on Stream Twitch drops (2 drops)",
+  "store": "Twitch",
+  "kind": "drop",
+  "url": "https://twitchdrops.app/game/marbles-on-stream",
+  "endsAt": "2026-12-30T16:59:59Z",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
@@ -2349,7 +2975,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/naraka-bladepoint",
-  "endsAt": "2026-12-30T03:59:59Z",
+  "endsAt": "2027-01-04T03:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2477,6 +3103,14 @@
   "url": "https://twitchdrops.app/game/tom-clancys-rainbow-six-siege",
   "endsAt": "2027-01-05T14:59:59Z",
   "requires": "Twitch account linked to the game",
+  "note": "Watch eligible streams with your Twitch account linked to the game"
+ },
+ {
+  "title": "RavenQuest Twitch drops (1 drops)",
+  "store": "Twitch",
+  "kind": "drop",
+  "url": "https://twitchdrops.app/game/ravenquest",
+  "endsAt": "2026-12-29T16:59:59Z",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
@@ -2700,7 +3334,7 @@
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/the-quinfall",
-  "endsAt": "2026-12-28T23:59:59Z",
+  "endsAt": "2026-12-29T23:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2728,15 +3362,6 @@
   "kind": "drop",
   "url": "https://twitchdrops.app/game/umamusume-pretty-derby",
   "endsAt": "2027-01-11T20:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
-  "title": "Viking Rise Twitch drops (2 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/viking-rise",
-  "endsAt": "2026-12-29T02:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -2786,29 +3411,11 @@
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
  {
-  "title": "West Hunt Twitch drops (5 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/west-hunt",
-  "endsAt": "2026-12-28T21:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
   "title": "Where Winds Meet Twitch drops (6 drops)",
   "store": "Twitch",
   "kind": "drop",
   "url": "https://twitchdrops.app/game/where-winds-meet",
   "endsAt": "2027-01-22T11:59:59Z",
-  "requires": "Twitch account linked to the game",
-  "note": "Watch eligible streams with your Twitch account linked to the game"
- },
- {
-  "title": "Wolvesville Twitch drops (1 drops)",
-  "store": "Twitch",
-  "kind": "drop",
-  "url": "https://twitchdrops.app/game/wolvesville",
-  "endsAt": "2026-12-28T23:59:59Z",
   "requires": "Twitch account linked to the game",
   "note": "Watch eligible streams with your Twitch account linked to the game"
  },
@@ -3695,6 +4302,15 @@
   "note": "100% off ($4.99 normally), verified $0 on 2026-12-24; claim to keep."
  },
  {
+  "title": "Briarholt: The Old Watch",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/briarholt-the-old-watch",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Brokenkites - Starguard: Exodus Run Soundtrack",
   "store": "itch.io",
   "kind": "dlc",
@@ -3929,6 +4545,15 @@
   "note": "100% off ($5.00 normally), verified $0 on 2026-12-17; claim to keep."
  },
  {
+  "title": "Cargo Empire 3D",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://baygin.itch.io/cargo-empire-3d",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off sale, verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Castle Clash",
   "store": "itch.io",
   "kind": "game",
@@ -4035,8 +4660,9 @@
   "store": "itch.io",
   "kind": "game",
   "url": "https://ahsanmakesgames.itch.io/circulett",
-  "endsAt": "2026-12-28T20:47:00Z",
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-13; claim to keep."
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), sale extended; verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Circus Honoris",
@@ -4087,9 +4713,9 @@
   "store": "itch.io",
   "kind": "game",
   "url": "https://ahsanmakesgames.itch.io/combat",
-  "endsAt": "2026-12-28T20:47:00Z",
+  "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-07; claim to keep. End time not shown."
+  "note": "100% off ($1.00 normally), sale extended; verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Concrete Veil",
@@ -4114,6 +4740,15 @@
   "url": "https://the-silent-house-studio.itch.io/cookieclicker",
   "endsAt": "2027-01-08T17:42:00Z",
   "note": "100% off (1.19€ normally), page shows 100% sale on 2026-12-11; claim to keep."
+ },
+ {
+  "title": "Core Colony",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://slimestudiosgames.itch.io/core-colony",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.50 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Core Miner",
@@ -4141,6 +4776,15 @@
   "endsAt": "2027-01-12T05:59:00Z",
   "endsApprox": false,
   "note": "100% off, sale end re-checked 2026-12-26; claim to keep."
+ },
+ {
+  "title": "Count To Four-Early Beta",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://iosyp.itch.io/count-to-four",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off sale, verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Countdown Cavern",
@@ -4360,9 +5004,9 @@
   "store": "itch.io",
   "kind": "game",
   "url": "https://bayte-realization.itch.io/deal-or-force",
-  "endsAt": "2026-12-28T21:00:00Z",
+  "endsAt": "2027-01-03T21:00:00Z",
   "endsApprox": false,
-  "note": "100% off on itch.io, re-verified $0 on 2026-12-08; claim to keep. End time not shown."
+  "note": "100% off ($2.50 normally), sale extended; verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Defender of the Stronghold",
@@ -4599,6 +5243,15 @@
   "note": "100% off, verified $0 on 2026-12-03; claim to keep."
  },
  {
+  "title": "Drydock Zero",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/drydock-zero",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Ducks vs Geese TD",
   "store": "itch.io",
   "kind": "game",
@@ -4649,6 +5302,15 @@
   "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-24; claim to keep."
+ },
+ {
+  "title": "ECHOS",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://atelier-lumen.itch.io/echos",
+  "endsAt": "2027-01-01T18:09:00Z",
+  "endsApprox": false,
+  "note": "100% off ($3.00 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Easy as Pi",
@@ -4848,6 +5510,15 @@
   "url": "https://whatnotstudios.itch.io/fairy-penguin-parade",
   "endsAt": "2027-01-15T07:00:00Z",
   "note": "100% off ($1.11 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Falling Legend: The Game",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://falling-legend.itch.io/falling-legend-the-game",
+  "endsAt": "2027-01-06T05:59:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Fear Assessment",
@@ -5052,6 +5723,15 @@
   "url": "https://cometslush.itch.io/glass-game",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.49 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Glass by the Gross",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/glass-by-the-gross",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Grandfather's Story",
@@ -5305,6 +5985,15 @@
   "url": "https://abuallush.itch.io/houseinpast",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "How To Pirate",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://levsplayingames.itch.io/howtopirate",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off sale, verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Human Body Explorer",
@@ -5897,6 +6586,15 @@
   "note": "100% off ($1.99 normally), verified $0 on 2026-12-17; claim to keep."
  },
  {
+  "title": "Low Water",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://doitreal.itch.io/low-water",
+  "endsAt": "2027-01-17T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off sale, verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Lunch Time.",
   "store": "itch.io",
   "kind": "game",
@@ -6135,6 +6833,15 @@
   "url": "https://abidzzz.itch.io/monarch",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($4.50 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Monkey'sPizza_Demo",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://iosyp.itch.io/monkeypizza-demo",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off (1.00€ normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Monster Hug",
@@ -6471,6 +7178,15 @@
   "note": "100% off ($3.79 normally), verified $0 on 2026-12-17; claim to keep."
  },
  {
+  "title": "Orcbreak Ridge",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/orcbreak-ridge",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Owner",
   "store": "itch.io",
   "kind": "game",
@@ -6767,6 +7483,15 @@
   "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
   "note": "100% off ($2.99 normally), verified $0 on 2026-12-23; claim to keep."
+ },
+ {
+  "title": "Puzzle Box Island",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://puzzle-box-island.itch.io/puzzle-box-island",
+  "endsAt": "2027-01-04T23:42:00Z",
+  "endsApprox": false,
+  "note": "100% off ($3.00 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Qorvathis An Umbral Isometry of the Vanishing Lattice",
@@ -7360,6 +8085,15 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
  },
  {
+  "title": "Slipstream Relay",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/slipstream-relay",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($2.99 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Snake3-by-Yukandhan",
   "store": "itch.io",
   "kind": "game",
@@ -7442,6 +8176,15 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
  },
  {
+  "title": "Sort the Presents",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/sort-the-presents",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Soul Deletion",
   "store": "itch.io",
   "kind": "game",
@@ -7455,8 +8198,9 @@
   "store": "itch.io",
   "kind": "game",
   "url": "https://ahsanmakesgames.itch.io/space-adventure",
-  "endsAt": "2026-12-28T20:47:00Z",
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-13; claim to keep."
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), sale extended; verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Space Algorithm",
@@ -7514,9 +8258,9 @@
   "store": "itch.io",
   "kind": "game",
   "url": "https://ahsanmakesgames.itch.io/speed-run",
-  "endsAt": "2026-12-28T20:47:00Z",
+  "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
+  "note": "100% off ($1.00 normally), sale extended; verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Spin Cycle: Laundry Day",
@@ -7533,6 +8277,15 @@
   "url": "https://comix-studios.itch.io/splat",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($1.25 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Sprinkle Shop",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/sprinkle-shop",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($2.99 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Sprout Valley Soundtrack",
@@ -7586,6 +8339,15 @@
   "note": "100% off ($1.99 normally), verified $0 on 2026-12-22; claim to keep."
  },
  {
+  "title": "Steel Wake",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://chokdeegame.itch.io/steel-wake",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($5.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Stick to it!",
   "store": "itch.io",
   "kind": "game",
@@ -7617,6 +8379,15 @@
   "url": "https://braindeadgames.itch.io/subjectzero",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($2.00 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Suck the Cream",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/suck-the-cream",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($2.99 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Sudoku",
@@ -7667,12 +8438,30 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-07; claim to keep."
  },
  {
+  "title": "TERRA: Origin Lab",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://chubzy9.itch.io/terra-origin-lab",
+  "endsAt": "2026-12-29T20:59:00Z",
+  "endsApprox": false,
+  "note": "100% off ($6.99 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "TETRITE",
   "store": "itch.io",
   "kind": "game",
   "url": "https://isaisstillalive.itch.io/tetrite",
   "endsAt": "2027-01-17T15:00:00Z",
   "note": "100% off ($3.99 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "THE LONG DREAM ANOMALY",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://gabriel-tolentino.itch.io/the-long-dream-anomaly",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($4.49 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "THE MIDNIGHT BUS",
@@ -7777,6 +8566,15 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
  },
  {
+  "title": "Tank Islands — Offline Edition",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://prostyjarechy.itch.io/tank-islands-offline",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Tanks Anyway",
   "store": "itch.io",
   "kind": "game",
@@ -7853,6 +8651,15 @@
   "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-22; claim to keep."
+ },
+ {
+  "title": "Thawline",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/thawline",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "The 2011 Jupiter Incident: Recovered Tapes",
@@ -7972,6 +8779,15 @@
   "note": "100% off ($5.00 normally), verified $0 on 2026-12-17; claim to keep."
  },
  {
+  "title": "The Hollow Between the Trees",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://mirazizalizadegmailcom.itch.io/the-hollow-between-the-trees",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($2.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "The Hospital",
   "store": "itch.io",
   "kind": "game",
@@ -7998,6 +8814,15 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-23; claim to keep."
  },
  {
+  "title": "The Last Red Lamp",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://rexvaga.itch.io/the-last-red-lamp",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "The Last Silence",
   "store": "itch.io",
   "kind": "game",
@@ -8007,12 +8832,30 @@
   "note": "100% off ($2.00 normally), verified $0 on 2026-12-23; claim to keep."
  },
  {
+  "title": "The Last Snowball Warrior",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://zqskk007.itch.io/the-last-snowball-warrior",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "The Last Tree",
   "store": "itch.io",
   "kind": "game",
   "url": "https://robertdolega.itch.io/the-last-tree",
   "endsAt": "2027-01-05T18:00:00Z",
   "note": "100% off ($3.99 normally), verified $0 on 2026-12-17; claim to keep."
+ },
+ {
+  "title": "The Last Visit",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://anujdubey770.itch.io/the-last-visit",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off sale, verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "The Log Loop 2D survival horror",
@@ -8030,6 +8873,15 @@
   "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
   "note": "100% off ($4.99 normally), verified $0 on 2026-12-24; claim to keep."
+ },
+ {
+  "title": "The Lost Arctic",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://puzzle-box-island.itch.io/the-lost-arctic",
+  "endsAt": "2027-01-04T23:42:00Z",
+  "endsApprox": false,
+  "note": "100% off ($2.00 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "The Lost Painter",
@@ -8126,6 +8978,15 @@
   "endsAt": "2027-01-03T05:59:00Z",
   "endsApprox": false,
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-25; claim to keep."
+ },
+ {
+  "title": "The Silent Stalker Episode 2: Abyuss",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://comecontroles.itch.io/the-silent-stalker-episode-2-abyuss",
+  "endsAt": "2027-01-03T05:59:00Z",
+  "endsApprox": false,
+  "note": "100% off sale, verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "The Sky Girl's Diner (PC) 天穹少女的食堂",
@@ -8273,12 +9134,22 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-07; claim to keep. Sale end re-checked 2026-12-25."
  },
  {
+  "title": "Tombolanza",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://clamora.itch.io/tombolanza",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off sale, verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "Top Down Showdown - Fast 2D Arena Shooter",
   "store": "itch.io",
   "kind": "game",
   "url": "https://ahsanmakesgames.itch.io/top-down-showdown",
-  "endsAt": "2026-12-28T20:47:00Z",
-  "note": "100% off ($1.00 normally), verified $0 on 2026-12-13; claim to keep."
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), sale extended; verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Trap Adventure: Color Brothers",
@@ -8345,9 +9216,18 @@
   "store": "itch.io",
   "kind": "game",
   "url": "https://ahsanmakesgames.itch.io/tubey-paingiver",
-  "endsAt": "2026-12-28T20:47:00Z",
+  "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
-  "note": "100% off ($1.00 normally), page shows 100% sale on 2026-12-11; claim to keep. End time not shown."
+  "note": "100% off ($1.00 normally), sale extended; verified $0 on 2026-12-29; claim to keep."
+ },
+ {
+  "title": "Tunnel Rat",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://slaughtergamesstudio.itch.io/tunnel-rat",
+  "endsAt": "2027-03-10T00:33:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "Tux Kart 3d",
@@ -8874,6 +9754,15 @@
   "note": "100% off ($1.00 normally), verified $0 on 2026-12-24; claim to keep."
  },
  {
+  "title": "Yolka Drive — Offline Edition",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://prostyjarechy.itch.io/yolka-drive-offline",
+  "endsAt": "2027-01-05T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.00 normally), verified $0 on 2026-12-29; claim to keep."
+ },
+ {
   "title": "You Better Watch Out!",
   "store": "itch.io",
   "kind": "game",
@@ -8949,6 +9838,15 @@
   "endsAt": "2027-01-05T18:00:00Z",
   "endsApprox": false,
   "note": "100% off ($3.00 normally), verified $0 on 2026-12-23; claim to keep."
+ },
+ {
+  "title": "curse of darkness",
+  "store": "itch.io",
+  "kind": "game",
+  "url": "https://azozgame.itch.io/cru",
+  "endsAt": "2027-01-16T18:00:00Z",
+  "endsApprox": false,
+  "note": "100% off ($1.50 normally), verified $0 on 2026-12-29; claim to keep."
  },
  {
   "title": "escalation X",
